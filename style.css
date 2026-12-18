@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f1eb;
+    color: #30251f;
+}
+
+header {
+    background: #30251f;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #c99a72;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: #e9dfd2;
+}
+
+.main div {
+    flex: 1;
+}
+
+.main h1 {
+    font-size: 40px;
+}
+
+.main img {
+    width: 45%;
+    border-radius: 5px;
+}
+
+.button {
+    display: inline-block;
+    background: #684832;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background: #936c4e;
+}
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.items div {
+    background: white;
+    padding: 20px;
+}
+
+.items p {
+    color: #777;
+}
+
+.items b {
+    color: #8b5e3c;
+}
+
+#about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: #e9dfd2;
+}
+
+#about img {
+    width: 45%;
+    border-radius: 5px;
+}
+
+#about p {
+    line-height: 1.6;
+}
+
+#contacts {
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, button {
+    padding: 12px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background: #684832;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #936c4e;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+footer {
+    background: #30251f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .main, #about {
+        flex-direction: column;
+    }
+
+    .main img, #about img {
+        width: 100%;
+    }
+
+    .main h1 {
+        font-size: 30px;
+    }
+
+    .items {
+        grid-template-columns: 1fr;
+    }
+}
